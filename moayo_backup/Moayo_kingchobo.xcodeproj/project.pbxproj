@@ -10,6 +10,26 @@
 		000000000000000000000120 /* Moayo_kingchobo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Moayo_kingchobo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		292F175D30C9892E0048D84E /* Exceptions for "week2" folder in "Moayo_kingchobo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				App/.gitkeep,
+			);
+			target = 000000000000000100000000 /* Moayo_kingchobo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		292F175E30C9892E0048D84E /* Exceptions for "week2" folder in "Compile Sources" phase from "Moayo_kingchobo" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 000000000000000120000000 /* Sources */;
+			membershipExceptions = (
+				App/.gitkeep,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		000000000000000000000010 /* Moayo_kingchobo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -18,6 +38,10 @@
 		};
 		296FC9F03091E017002DAF22 /* week2 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				292F175D30C9892E0048D84E /* Exceptions for "week2" folder in "Moayo_kingchobo" target */,
+				292F175E30C9892E0048D84E /* Exceptions for "week2" folder in "Compile Sources" phase from "Moayo_kingchobo" target */,
+			);
 			path = week2;
 			sourceTree = "<group>";
 		};
